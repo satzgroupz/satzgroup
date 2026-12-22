@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Satz Group</title>
+  <meta name="description" content="Contact Satz Group about your construction or solar project.">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="4" fill="#ffc42e"/><path d="M7 29V17h7v12M14 29V7h8v22M22 29V13h7v16M5 29h26" fill="none" stroke="#0b2744" stroke-width="2.5"/></svg> Satz Group</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Contact us</h1>
+        <p>Building, renovating or going solar? Share a few details and we will get back to you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>Reach us directly</h2>
+          <!-- TODO: replace with real details -->
+          <dl class="rows">
+            <div><dt>Phone</dt><dd>[Phone number]</dd></div>
+            <div><dt>Email</dt><dd>[Email address]</dd></div>
+            <div><dt>Office</dt><dd>[Office address]</dd></div>
+            <div><dt>Working hours</dt><dd>[Days and times]</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>Send an enquiry</h2>
+          <form class="form" id="contact-form">
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+            <div class="field"><label for="service">Service</label>
+              <select id="service" name="service">
+                <optgroup label="Construction">
+                  <option>Residential construction</option>
+                  <option>Commercial construction</option>
+                  <option>Renovation</option>
+                  <option>Interior work</option>
+                  <option>Planning and design</option>
+                  <option>Project management</option>
+                </optgroup>
+                <optgroup label="Green solar">
+                  <option>Rooftop solar for homes</option>
+                  <option>Solar for businesses</option>
+                  <option>Battery storage</option>
+                  <option>Solar maintenance</option>
+                </optgroup>
+                <option>Construction with solar</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field wide"><label for="message">About your project</label><textarea id="message" name="message" required></textarea></div>
+            <div class="wide"><button class="btn" type="submit">Send enquiry</button></div>
+            <p class="form-status wide" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="4" fill="#ffc42e"/><path d="M7 29V17h7v12M14 29V7h8v22M22 29V13h7v16M5 29h26" fill="none" stroke="#0b2744" stroke-width="2.5"/></svg> Satz Group</a>
+          <p>Construction and green solar for homes and businesses.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <!-- TODO: replace with real details -->
+          <ul>
+            <li>[Phone number]</li>
+            <li>[Email address]</li>
+            <li>[Office address]</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> Satz Group. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

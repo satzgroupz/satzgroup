@@ -1,0 +1,13 @@
+Stand-in photos from Wikimedia Commons, all CC0 (free to use, no credit required).
+They do not show Satz Group projects. Replace each file with your own photo, keeping the same file name.
+
+crane.jpg  https://commons.wikimedia.org/wiki/File:Tower_Crane_Orange_Hook.jpg
+crane-wide.jpg  https://commons.wikimedia.org/wiki/File:Crane_in_Piccadilly_York_Oct26.jpg
+site-wide.jpg  https://commons.wikimedia.org/wiki/File:Tower_crane_aerial_01.jpg
+site.jpg  https://commons.wikimedia.org/wiki/File:Constructions_and_scaffolding_at_the_Oosterdokseiland,_Amsterdam-Centrum.jpg
+office.jpg  https://commons.wikimedia.org/wiki/File:Glass_building_corner_(Unsplash).jpg
+house.jpg  https://commons.wikimedia.org/wiki/File:Zonnehoek.jpg
+solar.jpg  https://commons.wikimedia.org/wiki/File:Solar_panels_-_4_July_2025.jpg
+reno.jpg  https://commons.wikimedia.org/wiki/File:Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG
+inter.jpg  https://commons.wikimedia.org/wiki/File:Living_room_(Unsplash).jpg
+inst.jpg  https://commons.wikimedia.org/wiki/File:Solar_Panels_in_Romagnano,_Emilia-Romagna.jpg
